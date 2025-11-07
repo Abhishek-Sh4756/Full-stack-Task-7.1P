@@ -1,0 +1,50 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: lightcyan;   /* Light cyan background */
+  padding: 10px 20px;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+.navbar h2 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: bold;
+  color: black;
+}
+
+.navbar input[type="text"] {
+  flex: 1;
+  margin: 0 20px;
+  padding: 6px 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.navbar a {
+  margin-left: 15px;
+  text-decoration: none;
+  color: black;
+  font-weight: 500;
+  transition: color 0.2s ease-in-out;
+}
+
+.navbar button {
+ margin-left: 15px;
+  background-color: transparent;
+  border: none;
+  color: black;
+  font-weight: 500;
+  font-size: 16px;
+  cursor: pointer;
+  transition: color 0.2s ease-in-out;
+
+}
+.navbar a:hover {
+  color: blue; 
+}
+.navbar button:hover {
+  color: blue; 
+}

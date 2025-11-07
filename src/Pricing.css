@@ -1,0 +1,62 @@
+.pricing-container {
+  text-align: center;
+  padding: 60px 20px;
+  background-color: #f9fafb;
+  min-height: 100vh;
+}
+
+.plans {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+  margin-top: 40px;
+}
+
+.plan-card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 30px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+  width: 300px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+.plan-card h2 {
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.plan-card ul {
+  list-style: none;
+  padding: 0;
+  text-align: left;
+}
+
+.plan-card li {
+  margin-bottom: 8px;
+}
+
+.btn-free,
+.btn-premium {
+  margin-top: 20px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.btn-free {
+  background-color: #e5e7eb;
+}
+
+.btn-premium {
+  background-color: #2563eb;
+  color: white;
+}
+
+.premium {
+  border: 2px solid #2563eb;
+}

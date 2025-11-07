@@ -1,0 +1,46 @@
+.post-heading {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 26px;
+  color: skyblue;
+}
+
+.title-input {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  margin-bottom: 20px;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+}
+
+.editor-preview-container {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.editor-section,
+.preview-section {
+  flex: 1;
+  min-width: 35%;
+}
+
+
+.submit-btn {
+  display: block;
+  margin: 25px auto 0;
+  padding: 12px 25px;
+  background: skyblue;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.submit-btn:hover {
+  background: darkblue;
+}
